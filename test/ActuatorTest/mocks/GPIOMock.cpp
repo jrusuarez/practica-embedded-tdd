@@ -1,4 +1,4 @@
-#include "./GPIOMock.h"
+#include "./GPIOMock.hpp"
 
 void GPIOMockInit() {
 

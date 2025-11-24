@@ -1,6 +1,6 @@
 #include "CppUTest/TestHarness.h"
 #include "Actuator/Actuator.h"
-#include "mocks/GPIOMock.h"
+#include "mocks/GPIOMock.hpp"
 
 TEST_GROUP(ActuatorTestGroup)
 {
