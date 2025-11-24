@@ -4,3 +4,4 @@ test/*/objs
 test/*/test
 *.txt
 *.html
+*.o
