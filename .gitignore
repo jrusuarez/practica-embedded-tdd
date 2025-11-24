@@ -1,0 +1,6 @@
+test/src/
+test/*/lib
+test/*/objs
+test/*/test
+*.txt
+*.html
